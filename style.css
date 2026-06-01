@@ -1,0 +1,97 @@
+* {
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin:0;
+  align-items: center;
+  align-content: center;
+  padding-bottom: 30px;
+}
+
+header {
+  background-color: #33066e;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  font-size: xx-large;
+  width: 100%;
+  height: 70px;
+  line-height: 70px;
+}
+
+.qr-code-logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 20%;
+  padding-top: 8%;
+  padding-bottom: 3%;
+}
+ 
+.qr-code-generator-form {
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.form-input,
+.form-size-selection {
+  margin-bottom: 15px; 
+}
+
+#input-qr-code-size {
+  width: 100%; 
+  max-width: 150px; 
+  padding: 5px; 
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+#input-url {
+  width: 80%; 
+  max-width: 400px;
+  padding: 5px; 
+  font-size: 16px;
+}
+
+.form-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+button {
+  cursor: pointer;
+  outline: 0;
+  font-weight: bold;
+  line-height: 1.5;
+  text-align: center;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 20px;
+  transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+  color: #33066e;
+  border-color: #33066e;
+}
+
+button:hover {
+  color: #fff;
+  background-color: #33066e;
+  border-color: #33066e;
+}
+
+#qr-code {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; 
+  margin: 20px auto;
+  width: fit-content;
+}

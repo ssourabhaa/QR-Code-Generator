@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+  <header>QR Code Generator</header>
+  <div class="qr-code-generator-container">
+    <img class="qr-code-logo" src="qrcode_image.png" alt=""/>
+    <p>Enter a URL to generate the QR Code and download the image.</p>
+    <form id="qr-code-generator-form" class="qr-code-generator-form">
+      <div class="form-input-url">
+        <label for="input-url">URL</label>
+        <input id="input-url" type="url" placeholder="Enter a URL" required/>
+      </div>
+      <div class="form-size-selection">
+        <label for="input-qr-code-size">QR Code Dimension</label>
+        <select id="input-qr-code-size" name="size">
+          <option value="100">100x100</option>
+          <option value="200" selected>200x200</option>
+          <option value="300">300x300</option>
+          <option value="400">400x400</option>
+        </select>
+      </div>
+      <div class="form-button">
+        <button type="submit">Generate QR Code</button>
+      </div>
+    </form>
+    <div id="qr-code"></div>
+  </div>
+</body>
+</html>
